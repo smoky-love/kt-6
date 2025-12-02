@@ -1,0 +1,63 @@
+.Kig {
+gap: 20px;
+padding-top: 20px;
+padding-bottom: 30px;
+
+    display: flex;
+    grid-template-columns: repeat(3,250px);
+}
+.element {
+    width: 300px;
+height: 300px;
+padding-top: 20px;
+padding-bottom: 30px;
+
+    
+}
+.element2 {
+ width: 300px;
+height: 300px;
+padding-top: 20px;
+padding-bottom: 30px;
+
+   
+}
+.art {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 300px 100px;
+    background-color: aqua;
+}
+.ert {
+    grid-column: 1 / span 4;
+    background-color: aquamarine;
+    gap: 50px;
+}
+.erd {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color: blue;
+    gap: 50px;
+}
+.qwerty {
+   
+    height: 100px;
+   display: flex;
+   grid-column: 1 / span 4;
+   background-color: blueviolet;
+   gap: 500px;
+}
+.ytrewq {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    background-color: plum
+   
+}
+.numberr {
+    display: grid;
+    height: 100px;
+    grid-column: 1 / span 4;
+    background-color: palevioletred;
+    gap: 500px;
+    
+}
